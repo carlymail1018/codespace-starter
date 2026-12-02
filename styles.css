@@ -303,3 +303,109 @@ body::after {
   margin: 1rem 0;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
 }
+
+
+/* Hotspot Yearly Sightings Boxes */
+.hotspot-boxes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+  margin: 1.4rem 0 2rem 0;
+}
+
+.hotspot-year-box {
+  background: linear-gradient(135deg, #ffffff 0%, #f0faff 100%);
+  border: 2px solid #90e0ef;
+  border-left: 7px solid var(--ocean-bright);
+  border-radius: 16px;
+  padding: 1.2rem 1.45rem;
+  box-shadow: 0 5px 16px rgba(0, 119, 182, 0.1);
+  scroll-margin-top: 85px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.hotspot-year-box.hotspot-highlight {
+  border-color: var(--coral);
+  border-left-color: var(--coral);
+  box-shadow: 0 0 0 4px rgba(255, 77, 109, 0.22), 0 10px 26px rgba(0, 119, 182, 0.2);
+  transform: translateY(-2px);
+}
+
+.hotspot-box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.hotspot-box-header h4 {
+  margin: 0;
+  color: var(--ocean-deep);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.hotspot-total-badge {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+}
+
+.year-pill-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(78px, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.55rem;
+}
+
+@media (max-width: 680px) {
+  .year-pill-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.year-pill {
+  background: #ffffff;
+  border: 1.5px solid #bfefff;
+  border-radius: 12px;
+  padding: 0.6rem 0.5rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(3, 4, 94, 0.05);
+}
+
+.year-pill .yr-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #457b9d;
+}
+
+.year-pill .yr-count {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--ocean-deep);
+  line-height: 1.25;
+}
+
+.year-pill .yr-unit {
+  font-size: 0.75rem;
+  color: #5c7cfa;
+  color: #457b9d;
+}
+
+.back-to-map {
+  display: inline-block;
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ocean-bright);
+  text-decoration: none;
+}
+
+.back-to-map:hover {
+  text-decoration: underline;
+}
